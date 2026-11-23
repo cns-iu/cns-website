@@ -22815,6 +22815,20 @@
     ]
   },
   {
+    "slug": "6u0wnldpl55ta08obip8p",
+    "type": "presentation",
+    "title": "Generating the Human Reference Atlas KG",
+    "link": "https://linkml.io/linkml/get-involved/symposium-2026-schedule.html",
+    "dateStart": "2026-12-02T00:00:00.000Z",
+    "location": {
+      "venue": "LinkML Symposium",
+      "street": "Virtual"
+    },
+    "presenters": [
+      "bruce-w-herr-ii"
+    ]
+  },
+  {
     "slug": "6d9pj55zyu8oi3e0rfa0a",
     "type": "presentation",
     "title": "Amatria + Tavola tour for IOTW reception",
