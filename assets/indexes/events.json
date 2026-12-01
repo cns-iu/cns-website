@@ -11044,7 +11044,13 @@
     "featured": true,
     "location": {
       "raw": "Bloomington, Indiana, USA"
-    }
+    },
+    "media": [
+      {
+        "type": "photo-gallery",
+        "url": "https://photos.app.goo.gl/g6B6ps3MhkPa2MRr8"
+      }
+    ]
   },
   {
     "slug": "mvhw769umuppbp9ul8o3r",
