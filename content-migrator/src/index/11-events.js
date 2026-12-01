@@ -1,7 +1,7 @@
 import { readFileSync } from 'fs';
 import YAML from 'js-yaml';
 import { join } from 'path';
-import { formatDate, formatMarkdownLink, formatUrl, index, INDEXES, readIndex, readLookupIndex, removeNullishProps, writeMinifiedJSON } from './utils.js';
+import { formatDate, formatMarkdownLink, formatUrl, index, INDEXES, readIndex, removeNullishProps, writeMinifiedJSON } from './utils.js';
 
 const PEOPLE_FIELDS = ['organizers', 'attendees', 'presenters', 'instructors'];
 
@@ -9,6 +9,13 @@ function getTypeOptions(config) {
   const collection = config.collections.find((c) => c.name === 'event');
   const typeField = collection.fields.find((f) => f.name === 'type');
   return typeField.options;
+}
+
+function getMediaTypeLabels(config) {
+  const collection = config.collections.find((c) => c.name === 'event');
+  const mediaField = collection.fields.find((f) => f.name === 'media');
+  const typeField = mediaField.fields.find((f) => f.name === 'type');
+  return Object.fromEntries(typeField.options.map(({ label, value }) => [value, label]));
 }
 
 function formatLocation(location) {
@@ -47,8 +54,15 @@ function formatLocation(location) {
   return parts;
 }
 
-function buildDescription(item) {
-  const { slug, title, link, dateStart, dateEnd, location } = item;
+function formatMedia(slug, media, mediaTypeLabels) {
+  const links = (media ?? [])
+    .filter((entry) => entry.url)
+    .map((entry) => formatMarkdownLink(mediaTypeLabels[entry.type] ?? entry.type, formatUrl(slug, 'events', entry.url)));
+  return links.length > 0 ? ['\n\n', links.join(' | ')] : '';
+}
+
+function buildDescription(item, mediaTypeLabels) {
+  const { slug, title, link, dateStart, dateEnd, location, media } = item;
   const linkUrl = formatUrl(slug, 'events', link);
   const dateOptions = { year: 'numeric', month: 'short', day: 'numeric' };
 
@@ -57,6 +71,7 @@ function buildDescription(item) {
     '\n\n',
     dateEnd && dateEnd !== dateStart ? [formatDate(dateStart, dateOptions), ' - ', formatDate(dateEnd, dateOptions)] : formatDate(dateStart, dateOptions),
     location ? [' | ', formatLocation(location)] : '',
+    formatMedia(slug, media, mediaTypeLabels),
   ];
 
   return description.flat(10).join('').trim();
@@ -64,7 +79,8 @@ function buildDescription(item) {
 
 export function writeEventsIndex() {
   const events = readIndex('events');
-  const peopleLookup = readLookupIndex('people');
+  const config = YAML.load(readFileSync('../admin/config.yml', 'utf-8'));
+  const mediaTypeLabels = getMediaTypeLabels(config);
 
   const entries = events.map((item) => {
     if (!item.dateStart) {
@@ -83,7 +99,7 @@ export function writeEventsIndex() {
       dateStart: formatDate(dateStart),
       dateEnd: formatDate(dateEnd ?? dateStart),
       thumbnail: formatUrl(slug, 'events', thumbnail) || undefined,
-      description: buildDescription(item, peopleLookup),
+      description: buildDescription(item, mediaTypeLabels),
       people: people.length > 0 ? people : undefined,
       featured,
       projects,
