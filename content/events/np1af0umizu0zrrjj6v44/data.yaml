@@ -9,3 +9,6 @@ organizedByCns: true
 featured: true
 location:
   raw: Bloomington, Indiana, USA
+media:
+  - type: photo-gallery
+    url: https://photos.app.goo.gl/g6B6ps3MhkPa2MRr8
