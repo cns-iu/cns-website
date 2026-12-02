@@ -58,7 +58,7 @@ function formatMedia(slug, media, mediaTypeLabels) {
   const links = (media ?? [])
     .filter((entry) => entry.url)
     .map((entry) => formatMarkdownLink(mediaTypeLabels[entry.type] ?? entry.type, formatUrl(slug, 'events', entry.url)));
-  return links.length > 0 ? ['\n\n', links.join(' | ')] : '';
+  return links.length > 0 ? [' | ', links.join(' | ')] : '';
 }
 
 function buildDescription(item, mediaTypeLabels) {
