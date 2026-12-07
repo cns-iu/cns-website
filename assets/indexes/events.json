@@ -1486,6 +1486,19 @@
     "media": []
   },
   {
+    "slug": "spa1z1ciw32w8xszb1yzs",
+    "type": "conference",
+    "title": "Berlin Science Week",
+    "link": "https://photos.app.goo.gl/XREK5ZqoBnE7iHwF9",
+    "dateStart": "2026-11-09T00:00:00.000Z",
+    "dateEnd": "2026-11-11T00:00:00.000Z",
+    "thumbnail": "2-patricia-berlinscienceweek_copyright_info.jpg",
+    "location": {
+      "city": "Berlin",
+      "country": "Germany"
+    }
+  },
+  {
     "slug": "seja45x6gjpwzil6zjtzn",
     "type": "other",
     "title": "Luddy TechFest: Visualizing Science",
