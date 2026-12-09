@@ -11363,7 +11363,10 @@
       "postcode": "20036",
       "country": ""
     },
-    "organizers": []
+    "organizers": [],
+    "projects": [
+      "whole-person-physiome"
+    ]
   },
   {
     "slug": "gakg7ufo18obvqh8ajoxa",

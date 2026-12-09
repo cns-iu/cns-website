@@ -1318,7 +1318,7 @@
     "dateEnd": "2028-07-31T00:00:00.000Z",
     "thumbnail": "human-physiology-wpp.png",
     "link": "https://reporter.nih.gov/project-details/11224772",
-    "featured": true,
+    "featured": false,
     "projects": [
       "whole-person-physiome"
     ],
