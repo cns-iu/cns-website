@@ -11352,8 +11352,9 @@
     "title": "Whole Person Physiome 2nd Annual Data Jamboree",
     "dateStart": "2027-06-23T00:00:00.000Z",
     "dateEnd": "2027-06-24T00:00:00.000Z",
-    "thumbnail": "https://www.wholepersonphysiome.org/events",
+    "thumbnail": "wpp-metadata-thumbnail.png",
     "organizedByCns": true,
+    "featured": true,
     "location": {
       "venue": "IU Capital Campus",
       "street": "1619 Massachusetts Ave NW",
