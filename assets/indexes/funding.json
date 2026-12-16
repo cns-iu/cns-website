@@ -104,6 +104,19 @@
     "dateEnd": "2021-06-30T00:00:00.000Z"
   },
   {
+    "slug": "ijevhi5qpysbolk5q13jw",
+    "type": "research",
+    "title": "A Research Study to Assess Utility of VR in Structural Biology",
+    "name": "PO0401231",
+    "funder": "Guidehouse",
+    "amount": 68914,
+    "dateStart": "2026-11-01T00:00:00.000Z",
+    "dateEnd": "2027-03-21T00:00:00.000Z",
+    "investigators": [
+      "andreas-bueckle"
+    ]
+  },
+  {
     "slug": "fun-9",
     "type": "research",
     "title": "Mapping Indiana's Intellectual Space",
