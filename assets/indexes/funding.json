@@ -118,15 +118,17 @@
     "dateEnd": "2021-06-30T00:00:00.000Z"
   },
   {
-    "slug": "ikgqg9dfz3sof2k90x1co",
     "type": "research",
-    "title": "Adding dental, oral, and craniofacial tissues to the HRA",
+    "title": "Multiscale Visualization of CIFAR Data",
     "name": "NA",
-    "funder": "American Dental Association Science and Research Institute",
-    "amount": 27416,
-    "dateStart": "2024-08-15T00:00:00.000Z",
-    "dateEnd": "2025-06-15T00:00:00.000Z",
-    "featured": false
+    "funder": "Canadian Institute for Advanced Research",
+    "amount": 10465,
+    "dateStart": "2025-02-01T00:00:00.000Z",
+    "dateEnd": "2026-01-31T00:00:00.000Z",
+    "investigators": [
+      "katy-borner"
+    ],
+    "slug": "ikgqg9dfz3sof2k90x1co"
   },
   {
     "slug": "ijevhi5qpysbolk5q13jw",
