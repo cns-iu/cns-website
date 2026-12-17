@@ -1,0 +1,10 @@
+slug: paean-luby
+name: Paean Luby
+lastName: Luby
+image: paean_luby.jpg
+roles:
+  - type: student
+    topic: Independent Study
+    dateStart: 2026-01-01
+    degree: Ph.D.
+    department: Virtual Reality
