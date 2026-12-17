@@ -1396,6 +1396,20 @@
     "slug": "7wvk5i47d15bptzx3nn4j"
   },
   {
+    "slug": "6hqrz3zbffzevnxtk5r48",
+    "type": "research",
+    "title": "The Human Reference Atlas Organ Gallery Enables Autopsy and Pathology Training in Virtual Reality",
+    "name": "NA",
+    "funder": "University of Galway",
+    "amount": 17321,
+    "dateStart": "2025-12-19T00:00:00.000Z",
+    "dateEnd": "2026-06-30T00:00:00.000Z",
+    "featured": false,
+    "investigators": [
+      "andreas-bueckle"
+    ]
+  },
+  {
     "slug": "390mic4srymtm3sz8lwlc",
     "type": "research",
     "title": "Amplifying the Value of HuBMAP Data Through Data Interoperability and Collaboration",
