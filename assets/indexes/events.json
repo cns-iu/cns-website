@@ -11040,6 +11040,22 @@
     ]
   },
   {
+    "slug": "nuweg56gr4cslkk0fbcnl",
+    "type": "workshop",
+    "title": "CIFAR-Helmholtz Workshop on AI Driven Discovery Systems in Science",
+    "dateStart": "2027-02-22T00:00:00.000Z",
+    "dateEnd": "2027-02-24T00:00:00.000Z",
+    "organizedByCns": false,
+    "featured": false,
+    "location": {
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    "presenters": [
+      "katy-borner"
+    ]
+  },
+  {
     "slug": "np1af0umizu0zrrjj6v44",
     "type": "celebration",
     "title": "CNS 20th Anniversary Celebration",
