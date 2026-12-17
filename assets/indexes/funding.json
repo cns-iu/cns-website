@@ -77,6 +77,20 @@
     ]
   },
   {
+    "slug": "judmvogcs37ac7fwlctuy",
+    "type": "research",
+    "title": "MacMillan Multiscale Human",
+    "name": "NA",
+    "funder": "Canadian Institute for Advanced Research",
+    "amount": 185379,
+    "dateStart": "2023-04-01T00:00:00.000Z",
+    "dateEnd": "2028-03-31T00:00:00.000Z",
+    "featured": false,
+    "investigators": [
+      "katy-borner"
+    ]
+  },
+  {
     "slug": "jeflfs4lvdnve25yq67dw",
     "type": "research",
     "title": "National Institute of Diabetes and Digestive and Kidney Diseases ATLAS (D2K-ATLAS) Center as an Accessible, Comprehensive Data Portfolio for Renal and Genitourinary Development and Disease",
