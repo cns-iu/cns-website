@@ -24,8 +24,8 @@ roles:
     office: ""
     email: ""
     fax: ""
-  - type: member
-    title: Undergraduate Research Assistant
-    status: part-time
-    interests: ""
+  - type: student
+    topic: Human Reference Atlas
     dateStart: 2026-09-24
+    degree: Masters
+    department: ISE
