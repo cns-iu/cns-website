@@ -119,11 +119,11 @@
         "fax": ""
       },
       {
-        "type": "member",
-        "title": "Undergraduate Research Assistant",
-        "status": "part-time",
-        "interests": "",
-        "dateStart": "2026-09-24T00:00:00.000Z"
+        "type": "student",
+        "topic": "Human Reference Atlas",
+        "dateStart": "2026-09-24T00:00:00.000Z",
+        "degree": "Masters",
+        "department": "ISE"
       }
     ]
   },
