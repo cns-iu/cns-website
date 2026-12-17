@@ -118,6 +118,17 @@
     "dateEnd": "2021-06-30T00:00:00.000Z"
   },
   {
+    "slug": "ikgqg9dfz3sof2k90x1co",
+    "type": "research",
+    "title": "Adding dental, oral, and craniofacial tissues to the HRA",
+    "name": "NA",
+    "funder": "American Dental Association Science and Research Institute",
+    "amount": 27416,
+    "dateStart": "2024-08-15T00:00:00.000Z",
+    "dateEnd": "2025-06-15T00:00:00.000Z",
+    "featured": false
+  },
+  {
     "slug": "ijevhi5qpysbolk5q13jw",
     "type": "research",
     "title": "A Research Study to Assess Utility of VR in Structural Biology",
