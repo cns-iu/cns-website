@@ -1329,6 +1329,20 @@
     "receivedAmount": 15000
   },
   {
+    "slug": "ffjjyz8o117sgwkcqm24x",
+    "type": "research",
+    "title": "Multiscale Human Reference Atlas - An Ontological Bridge Between Anatomy And Disease",
+    "name": "NA",
+    "funder": "Stiftung Charité Visiting Fellowship",
+    "amount": 170342,
+    "dateStart": "2025-06-01T00:00:00.000Z",
+    "dateEnd": "2028-05-31T00:00:00.000Z",
+    "featured": false,
+    "investigators": [
+      "katy-borner"
+    ]
+  },
+  {
     "slug": "av5ngl80iqd71kwa6ag1x",
     "type": "research",
     "title": "3D Multiscale Biomolecular Human Reference Atlas Construction, Visualization and Usage",
